@@ -1,6 +1,6 @@
 # Blue Team Labs Online: Investigation Write-Ups
 
-Write-ups of [Blue Team Labs Online](https://blueteamlabs.online) investigations by **Deshunn Jackson**, organized by difficulty and category: SOC, Incident Response, Digital Forensics and Reverse Engineering. Each write-up covers the scenario, the tools used, the investigation steps and the findings.
+Write-ups of [Blue Team Labs Online](https://blueteamlabs.online) investigations, organized by difficulty and category: SOC, Incident Response, Digital Forensics and Reverse Engineering. Each write-up covers the scenario, the tools used, the investigation steps and the findings.
 
 ## Completed
 
